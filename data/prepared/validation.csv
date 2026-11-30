@@ -1,0 +1,234 @@
+text,category
+Is there a reason my new card hasn't arrived yet?,card_arrival
+How long will it take for me to get my card?,card_arrival
+WHAT IS THE SOLUTION OF THIS PROBLEM,card_arrival
+Why has my new card still not come?,card_arrival
+Will I be able to track the card that was sent to me?,card_arrival
+How do I track the card you sent to me?,card_arrival
+I was issued a card about a week ago. why hasn't it come in yet?,card_arrival
+I don't have my card in 1 week.  Should I be worried?,card_arrival
+I was expecting my new card by now.,card_arrival
+My card hasn't arrived yet. What do I do?,card_arrival
+My card never arrived.,card_arrival
+Could I get tracking on the card?,card_arrival
+i havent got my card,card_arrival
+Where is my credit card that was to be mailed?,card_arrival
+how to track the card you sent,card_arrival
+My new card hasn't came in.,card_arrival
+Does the package with my card have tracking?,card_arrival
+Can I track the card that was just sent to me?,card_arrival
+When will I recieve my new card?,card_arrival
+Is there a way I can get my card expedited?,card_arrival
+My card hasn't shown up yet.,card_arrival
+How can I track my card's delivery?,card_arrival
+What is the expected delivery date for my card?,card_arrival
+Can I track the card that you sent me in the mail?,card_arrival
+Can I track when my card will be delivered?,card_arrival
+"I've been waiting a while for my card, is there a way to know when it will arrive?",card_arrival
+When will my new card arrive?,card_arrival
+2 weeks ago I ordered my new card.  It isn't here.  What should I do?,card_arrival
+How long will it be to get this new card?,card_arrival
+Can I track my card while it is in the process of delivery?,card_arrival
+Is there a tracking number for the card?,card_arrival
+Please help.  The card won't work.,card_not_working
+Can you tell me why I can't make any transactions?,card_not_working
+What do I do if my card gets broken?,card_not_working
+My card is not working when I try to use it.,card_not_working
+Today I was out eating and my card was declined. Why's that?,card_not_working
+What do I do if my card is not working?,card_not_working
+I can't seem to use my card. Can you help?,card_not_working
+"My Netflix subscription says that there is an issue with my card information, but I thought everything was fine. Why would it be declined?",card_not_working
+My card won't work right now.,card_not_working
+Please help me!  My physical card isn't working right.,card_not_working
+I can't seem to be able to use my card,card_not_working
+My card seems to not be working at all.,card_not_working
+How can it be that my Card is not functioning anymore?,card_not_working
+When I was in a restaurant today my card was declined and payment wouldn't go through and I need help. Can you fix this?,card_not_working
+My card hasn't been working when I try to use it.,card_not_working
+What's going on? My card wont accept any transactions.,card_not_working
+Why is my card not working anymore?,card_not_working
+WHAT IS THE MAIN REASON OF THIS PROBLEM,card_not_working
+How do I check security settings using the app?,card_not_working
+HOW LONG THE CARD VALIDITY,card_not_working
+I wasn't able to use my card today when I went out for lunch. Wondering why that is?,card_not_working
+I tried using my card at multiple vendors and now it's not working.,card_not_working
+Why is the payment I made still pending?,pending_card_payment
+Why didn't my payment process,pending_card_payment
+I got some items this morning but the payment says pending,pending_card_payment
+Why haven't I gotten my payment yet?,pending_card_payment
+How long will my payment be pending?,pending_card_payment
+"Card payment is still pending, why is that the case?",pending_card_payment
+"My card payment is just showing up as pending since forever, what's going on with that, when should it be going through?",pending_card_payment
+I have a pending payment on my card.  Why?,pending_card_payment
+How long does it take for my payment to process?,pending_card_payment
+How long does it actually take for a card payment to go through? There's one stuck since a couple of days already that doesn't seem to move,pending_card_payment
+My purchase from this morning still is pending.,pending_card_payment
+Why is the purchase I made this morning still pending?,pending_card_payment
+I've made a card payment a couple of days ago now but it looks like the money is stuck. How long does it typically take for the payment to go through?,pending_card_payment
+Why is the payment from my card still pending?,pending_card_payment
+How is my card payment still pending?,pending_card_payment
+How long does it actually take my card payment to make it to the account? I've made a payment a couple of days ago but it hasn't moved since.,pending_card_payment
+Why hasn't my card payment cleared yet?,pending_card_payment
+Card payment still pending.,pending_card_payment
+How long does it actually take for a card payment to go through? There's one stuck since a couple days already that doesn't seem to move,pending_card_payment
+Why is the payment on my card still pending?,pending_card_payment
+Why hasn't my payment gone through yet?,pending_card_payment
+How long does a payment show as pending before i should worry about it?,pending_card_payment
+"Hello, I made a payment with my card and it's not working. It's been a while and still says its pending. Can you tell when this will go through?",pending_card_payment
+"My card payment is just showing up as pending and it has been a while , what's going on with that, it should be going through at some point?",pending_card_payment
+After making a payment with my card it doesn't seem to have worked. It's just showing to be pending. When will this actually be going through?,pending_card_payment
+"My card payment is showing up as pending for a very long time, what's going on with that, it should be going through at some point?",pending_card_payment
+"Hi, status of one of my card payment is still pending from a while. Please let e know how much time it will take to complete.",pending_card_payment
+A card payment on my account is shown as pending.,pending_card_payment
+"There is a pending payment on my account, what does this mean?",pending_card_payment
+There is a single payment on my card which shows as pending.,pending_card_payment
+My payment is taking a long time to go through.,pending_card_payment
+I have a card payment that has been pending for some time and would like to know when it is going to go through.,pending_card_payment
+Can you tell me why my card payment did not work?,declined_card_payment
+is there a reason that my payment didnt go through,declined_card_payment
+Please help to explain to me why my new card was declined when I tried to use it at my grocery store this morning to pay for the items I needed.  I tried three times to use it and it kept being declined.  I was very embarrassed standing there trying to buy my groceries.,declined_card_payment
+"I have enough money in my account, so why is my card being declined?",declined_card_payment
+My card was declined,declined_card_payment
+I tried to pay with my card and it didn't work,declined_card_payment
+"Card payment was declined, do you know why?",declined_card_payment
+Why is it saying my card payment is declined when I made it?,declined_card_payment
+Tell me why my card payment was declined.,declined_card_payment
+My latest payment was declined! What happened! I was told everything had been resolved and was back to working order again.,declined_card_payment
+Can you tell me why my card is not working? I keep trying to use it but it keeps rejecting my payment. I am being careful and entering the info correctly but it still happens.,declined_card_payment
+I was just shopping online for some tickets and the payment was declined by you.  Why has this happened?  I am certain I have the right amount of funds in my account.,declined_card_payment
+Card payment didn't go through.,declined_card_payment
+My card couldn't pay in a shop.,declined_card_payment
+How come my card payment has been declined?,declined_card_payment
+my payment was rejected,declined_card_payment
+I just got my new card and tried using it and it was declined?,declined_card_payment
+Why has my card declined,declined_card_payment
+I was just needing to know why my card got declined,declined_card_payment
+I use this card all the time so why did it get declined at the store today?,declined_card_payment
+My card was rejected,declined_card_payment
+Could you please tell me why my card payment didn't work?,declined_card_payment
+I could not use my card in a store.,declined_card_payment
+Why would a card payment be declined?,declined_card_payment
+"I was out today looking forward to paying with my brand new card, turns out the payment just kept getting declined. This is pretty sad, what's going on?",declined_card_payment
+My card was refused,declined_card_payment
+What could the reason be that my payment card was declined?,declined_card_payment
+Why was the payment on my card declined?,declined_card_payment
+"I was just shopping and my payment was declined in a store!  It was very embarrassing, what is going on and when will it be fixed?",declined_card_payment
+Whats the reason for my payment being declined? It looked like everything went through ok and my account was good.,declined_card_payment
+"My payment has been declined!! What's going on, I thought everything was alright and working well?",declined_card_payment
+My transfer says pending. What does that mean?,pending_transfer
+"How long do EU transfers take? I bought something online a couple of days ago , sent the money immediately online but the seller says it is still not there yet.",pending_transfer
+"Transfers may show up as pending for up to one day while they are processed by one of our payment processors. Then, they will depart for the beneficiary accounts. Please also double-check that you have entered the correct account details. SEPA transfers can take up to two business days, and SWIFT transfers can take up to five business days.",pending_transfer
+I have a transfer waiting.,pending_transfer
+My transfer is stuck pending? How do we fix it to it goes through?,pending_transfer
+I am still waiting for a transfer to show,pending_transfer
+I wanted to know why there is a transfer of mine pending.,pending_transfer
+"How long do EU transfers actually take? I bought something online a couple days ago, sent the money immediately online but the seller says it's still not there yet.",pending_transfer
+"How long does the ""pending"" period of a transfer take?",pending_transfer
+My money transfer has not happened yet,pending_transfer
+My money transfer has not yet occurred,pending_transfer
+"I'm waiting for a money transfer to show, still.",pending_transfer
+I bought something on line a and the seller hasn't received the money I sent could you please tell me how long an EU transfer takes?,pending_transfer
+How long is the wait for a money transfer to post?,pending_transfer
+Can you tell me when the transfer will be completed?,pending_transfer
+Why is my transfer stuck on pending?,pending_transfer
+My transfer's stuck on pending.,pending_transfer
+Why isn't my pending transfer finished?,pending_transfer
+How much longer do I have to wait until my transaction is complete? I transferred money to another country many hours ago and the transaction is still pending.,pending_transfer
+"Pending still shows on this transfer, why?",pending_transfer
+I have a pending transaction,pending_transfer
+Tell me why my transfer is pending.,pending_transfer
+Could you please help me figure out why the seller has not received their money after I sent it.,pending_transfer
+Is my transfer pending?,pending_transfer
+How long does it take for a money transfer to show up?,pending_transfer
+A transfer to my account shows as still pending and I wanted to know how long it is suppose to take to clear.,pending_transfer
+What is the average pending time for a transaction?,pending_transfer
+"I've been waiting for a pending transfer to go through for a while now, and don't see any reason why I've been waiting this long.  I know that I have the correct account details, so that isn't the problem.",pending_transfer
+I don't see a money transfer yet,pending_transfer
+Why is my last transfer pending?,pending_transfer
+How do i cancel a charge?,cancel_transfer
+How can I cancel this transaction?,cancel_transfer
+I need to reverse a transaction,cancel_transfer
+I need to stop a transaction that I made.,cancel_transfer
+is it possible to cancel transactions?,cancel_transfer
+I need help right now. I realize I sent my payment to the wrong account number after making a typo. Please cancel the transfer now since I can't do it from the app.,cancel_transfer
+How do I cancel a transaction?,cancel_transfer
+I need to cancel a transfer,cancel_transfer
+I inadvertently completed a transaction on a wrong account.,cancel_transfer
+"Please cancel my most recent transfer, it was a mistake. This is an emergency. It needs to be canceled before it goes through.",cancel_transfer
+I've made a horrible mistake!  I transferred money to the wrong account by accident!  I entered one of the digits wrong.  I need this cancelled immediately please.,cancel_transfer
+A transfer has been made in my account that I need to cancel.  This was a mistake on my part and I hope we can get this resolved quickly.,cancel_transfer
+Is it possible for a transaction to be cancelled?,cancel_transfer
+I need to cancel my recent transfer. I made a mistake. Please help quickly before the transfer goes through.,cancel_transfer
+"Hi , I just came to know I made the wrong transaction  yesterday. Would  you please make it correct?I need it by tomorrow.",cancel_transfer
+I made a mistake and performed a transaction on the wrong account!,cancel_transfer
+"Yesterday, I made an incorrect payment to the wrong account for my rent payment. I need this addressed as soon as possible and the funds transferred to the correct account by no later than tomorrow.",cancel_transfer
+I need to cancel my recent transfer as soon as possible. I made an error there. Please help before it goes through.,cancel_transfer
+What are the steps I need to take to cancel a transaction?,cancel_transfer
+"Cancel my transfer, please.",cancel_transfer
+I recently made a transfer that I would like to cancel,cancel_transfer
+"I made a mistake of transferring, can I cancel my previous transfer?",cancel_transfer
+Please help!  The app won't let me cancel a money transfer.  I accidently sent money to an account that wasn't mine.  I need this cancelled immediately.,cancel_transfer
+How fast can you fix an error in payment?  I made a payment in the wrong account yesterday and it needs to be adjusted by tomorrow for my rent.,cancel_transfer
+How to cancel a transaction,cancel_transfer
+I just realized I made the wrong transaction yesterday. Would  you please make it correct?I need it by tomorrow Please.,cancel_transfer
+The wrong account was used during a transaction.,cancel_transfer
+My transaction from earlier needs to be reversed.,cancel_transfer
+Please help me cancel a transaction.,cancel_transfer
+How can I cancel a transfer I made,cancel_transfer
+I just realised I made the wrong payment yesterday. Can you please change it to the right account? It's my rent payment and really really needs to be in the right account by tomorrow,cancel_transfer
+I saw a fee on my receipt from withdrawing money while shopping earlier.  Is there supposed to be a fee for this type of transaction?,cash_withdrawal_charge
+Why did you charge me extra when I withdrew cash?,cash_withdrawal_charge
+Why have I all of a sudden been charged for my ATM withdrawal? I thought the withdrawals were free because this is the first time I've ever had this problem.,cash_withdrawal_charge
+Tell me why there is a charge on my cash withdrawl.,cash_withdrawal_charge
+Do cash withdrawals cost anything?,cash_withdrawal_charge
+Why are you charging me for ATM withdrawal? It has always been free before.,cash_withdrawal_charge
+Why was there a fee with my cash withdrawal?,cash_withdrawal_charge
+Why was I charged a fee for withdrawing money off my card?,cash_withdrawal_charge
+"I have never been charged for making an ATM cash withdrawal before, but I am now being charged a fee to withdraw cash. What happened?",cash_withdrawal_charge
+Why was I charged a fee for my withdrawal?,cash_withdrawal_charge
+Why did you charge me extra for withdrawing money?,cash_withdrawal_charge
+Why was i charged for making a withdrawal? After i went grocery shopping i withdrew some money from my account and now there is another charge.,cash_withdrawal_charge
+"When I withdrew money from my account the other day, I noticed that there was a fee.  I didn't think that there were any fees for withdrawals...?  How much will I be charged?",cash_withdrawal_charge
+Why am I being charged for getting cash?,cash_withdrawal_charge
+I used an ATM and there was an extra charge.,cash_withdrawal_charge
+How come I got charged extra for withdrawing cash?,cash_withdrawal_charge
+Why am I being charged to withdrawal money?,cash_withdrawal_charge
+Why is there a fee for getting cash?,cash_withdrawal_charge
+I noticed a different charge while I was taking my money out.,cash_withdrawal_charge
+Why are fees charged for cash withdrawals? I went to withdraw some money earlier today after shopping. There's a new fee that there.,cash_withdrawal_charge
+Why was I charged for getting cash?,cash_withdrawal_charge
+Why am I being charged for withdrawing cash but haven't in the past?,cash_withdrawal_charge
+I made a cash withdrawal and was charged a fee incorrectly can you help with this?,cash_withdrawal_charge
+"Is there a fee when I get cash from an ATM? Is there a limit I can take out? If there is a fee, what is it?",cash_withdrawal_charge
+Why is it I am charged an extra fee when I use the ATM?,cash_withdrawal_charge
+I was recently charged for withdrawing money from my bank ATM. How can that be possible when I haven't been charged for using it before?,cash_withdrawal_charge
+I was charged a fee for withdrawing cash.,cash_withdrawal_charge
+I was charged a fee with my cash withdrawal that I shouldn't have been charged.,cash_withdrawal_charge
+I got charged fees for withdrawing cash!,cash_withdrawal_charge
+Tell me why there is an extra charge when I used an ATM?,cash_withdrawal_charge
+Why are you charging fees on cash withdrawals? I went to withdraw some money earlier today after buying groceries. There's a fee that wasn't there before.,cash_withdrawal_charge
+Why am I being charged to make cash withdrawals? I thought they were supposed to be free!,cash_withdrawal_charge
+"I want to get some cash from the ATM using my card but I dont want to be charged any fees. Ive taken some money out before with no fees, but recently Ive been getting charged. Why?",cash_withdrawal_charge
+"The past few times I've been to the ATM, I was charged a withdrawal fee. Have your policies changed regarding fees?",cash_withdrawal_charge
+"When I withdrew my money, why was there an extra charge?",cash_withdrawal_charge
+I've forgotten my app passcode completely.,passcode_forgotten
+What can I do if my passcode won't work?,passcode_forgotten
+I happened to forget my password,passcode_forgotten
+"I need to reset my passcode, this one isn't working",passcode_forgotten
+I forgot the passcode on my app.,passcode_forgotten
+I've completely forgot the code to get into the app.,passcode_forgotten
+"I thought I knew my password but I guess I was wrong, what can I do now?",passcode_forgotten
+I have forgotten my passcode,passcode_forgotten
+How do I reset my passcode?,passcode_forgotten
+My passcode was denied.,passcode_forgotten
+I don't know my password anymore.,passcode_forgotten
+I can't get into the app with the passcode.,passcode_forgotten
+What should I do if I don't know my password?,passcode_forgotten
+Need a new passcode.,passcode_forgotten
+Lost password,passcode_forgotten
+Are there directions to get a new passcode if I forgot mine?,passcode_forgotten
+How do I get the passcode reset?,passcode_forgotten
+Where do I go to reset the passcode?,passcode_forgotten
+What do I do if I can't access my passcode?,passcode_forgotten
+"Disaster, I've totally forgotten my passcode, can you help me?",passcode_forgotten
+My passcode is not being accepted,passcode_forgotten

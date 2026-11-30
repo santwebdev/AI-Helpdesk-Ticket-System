@@ -1,0 +1,13 @@
+{
+  "frozenBeforeFinalTestEvaluation": true,
+  "frozenAtStage": "After first validation run; no tuning or test-set inspection",
+  "seed": 42,
+  "model": "ML.NET 5.0.1 FeaturizeText defaults + SdcaMaximumEntropy, 100 maximum iterations, one thread",
+  "input": "Ticket Description only",
+  "trainingExamples": 930,
+  "validationExamples": 233,
+  "selection": "Use the requested initial SDCA pipeline without hyperparameter search. All thresholds/rules fixed before final test evaluation.",
+  "baseline": "Ordered rules in src/SmartHelpdesk.Trainer/KeywordBaseline.cs; independent of API; unclassified is an error",
+  "validation": { "mlAccuracy": 0.9356223175965666, "mlMacroF1Rounded": 0.9317, "baselineAccuracyRounded": 0.6567, "baselineMacroF1Rounded": 0.7611 },
+  "reviewPolicy": "Every newly predicted ticket awaits human category review; no model-score threshold or out-of-domain detector is claimed."
+}

@@ -1,0 +1,214 @@
+{
+  "method": "ml",
+  "split": "validation",
+  "examples": 233,
+  "accuracy": 0.9356223175965666,
+  "macroF1": 0.9316763688230618,
+  "unclassified": 0,
+  "perClass": [
+    {
+      "category": "card_arrival",
+      "support": 31,
+      "tp": 29,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.9666666666666667,
+      "recall": 0.9354838709677419,
+      "f1": 0.9508196721311476
+    },
+    {
+      "category": "card_not_working",
+      "support": 22,
+      "tp": 17,
+      "fp": 5,
+      "fn": 5,
+      "precision": 0.7727272727272727,
+      "recall": 0.7727272727272727,
+      "f1": 0.7727272727272727
+    },
+    {
+      "category": "pending_card_payment",
+      "support": 32,
+      "tp": 30,
+      "fp": 3,
+      "fn": 2,
+      "precision": 0.9090909090909091,
+      "recall": 0.9375,
+      "f1": 0.923076923076923
+    },
+    {
+      "category": "declined_card_payment",
+      "support": 31,
+      "tp": 27,
+      "fp": 5,
+      "fn": 4,
+      "precision": 0.84375,
+      "recall": 0.8709677419354839,
+      "f1": 0.8571428571428571
+    },
+    {
+      "category": "pending_transfer",
+      "support": 30,
+      "tp": 28,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1,
+      "recall": 0.9333333333333333,
+      "f1": 0.9655172413793104
+    },
+    {
+      "category": "cancel_transfer",
+      "support": 31,
+      "tp": 31,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.96875,
+      "recall": 1,
+      "f1": 0.9841269841269841
+    },
+    {
+      "category": "cash_withdrawal_charge",
+      "support": 35,
+      "tp": 35,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "category": "passcode_forgotten",
+      "support": 21,
+      "tp": 21,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    }
+  ],
+  "confusionMatrix": {
+    "rowLabels": [
+      "card_arrival",
+      "card_not_working",
+      "pending_card_payment",
+      "declined_card_payment",
+      "pending_transfer",
+      "cancel_transfer",
+      "cash_withdrawal_charge",
+      "passcode_forgotten"
+    ],
+    "columnLabels": [
+      "card_arrival",
+      "card_not_working",
+      "pending_card_payment",
+      "declined_card_payment",
+      "pending_transfer",
+      "cancel_transfer",
+      "cash_withdrawal_charge",
+      "passcode_forgotten",
+      "unclassified"
+    ],
+    "counts": [
+      [
+        29,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        17,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        30,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        1,
+        27,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        28,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        31,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        21,
+        0
+      ]
+    ]
+  },
+  "latency": {
+    "methodology": "30 warmup calls; one sequential pass; Stopwatch per single prediction; excludes model load, network, DB; no engine creation; no forced GC. Same process/architecture, separate method passes.",
+    "meanMilliseconds": 0.016653648068669535,
+    "medianMilliseconds": 0.013,
+    "p95Milliseconds": 0.0368,
+    "architecture": "Arm64",
+    "os": "macOS 26.7.1",
+    "runtime": "10.0.15"
+  },
+  "modelSha256": "b8eb31ec23f4e8fdb158969f00899aa00544aece709db514c298db056c6ad13a",
+  "measuredAtUtc": "2026-11-22T13:43:08.410606Z"
+}

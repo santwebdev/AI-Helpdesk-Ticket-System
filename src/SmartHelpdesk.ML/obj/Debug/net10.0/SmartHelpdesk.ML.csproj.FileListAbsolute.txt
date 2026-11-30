@@ -1,0 +1,12 @@
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/bin/Debug/net10.0/SmartHelpdesk.ML.deps.json
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/bin/Debug/net10.0/SmartHelpdesk.ML.dll
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/bin/Debug/net10.0/SmartHelpdesk.ML.pdb
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/obj/Debug/net10.0/SmartHelpdesk.ML.csproj.AssemblyReference.cache
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/obj/Debug/net10.0/SmartHelpdesk.ML.GeneratedMSBuildEditorConfig.editorconfig
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/obj/Debug/net10.0/SmartHelpdesk.ML.AssemblyInfoInputs.cache
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/obj/Debug/net10.0/SmartHelpdesk.ML.AssemblyInfo.cs
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/obj/Debug/net10.0/SmartHelpdesk.ML.csproj.CoreCompileInputs.cache
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/obj/Debug/net10.0/SmartHelpdesk.ML.dll
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/obj/Debug/net10.0/refint/SmartHelpdesk.ML.dll
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/obj/Debug/net10.0/SmartHelpdesk.ML.pdb
+/Users/santoshmakne/Project/src/SmartHelpdesk.ML/obj/Debug/net10.0/ref/SmartHelpdesk.ML.dll

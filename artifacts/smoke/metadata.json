@@ -1,0 +1,91 @@
+{
+  "version": "banking8-d5c17b1376fc",
+  "modelSha256": "d5c17b1376fc866f1722aad80b800fd089e9a5d2fc478fd7708d4e4dfacd7ddc",
+  "trainedAtUtc": "2026-11-22T13:43:06.930947Z",
+  "algorithm": "ML.NET FeaturizeText \u002B SdcaMaximumEntropy",
+  "seed": 42,
+  "iterations": 100,
+  "threads": 1,
+  "input": "Description only",
+  "examples": 96,
+  "smoke": true,
+  "trainingSeconds": 0.2434602,
+  "categories": [
+    "card_arrival",
+    "card_not_working",
+    "pending_card_payment",
+    "declined_card_payment",
+    "pending_transfer",
+    "cancel_transfer",
+    "cash_withdrawal_charge",
+    "passcode_forgotten"
+  ],
+  "dataset": {
+    "source": "PolyAI-LDN/task-specific-datasets / BANKING77",
+    "revision": "57ec275d8078af65b7731c2a98be812d844a6d6b",
+    "attribution": "Casanueva et al. (2020), Efficient Intent Detection with Dual Sentence Encoders. CC BY 4.0.",
+    "sourceSha256": {
+      "train": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+      "test": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d"
+    },
+    "seed": 42,
+    "validationFraction": 0.2,
+    "audit": {
+      "train": {
+        "original": 10003,
+        "selected": 1164,
+        "emptyRemoved": 0,
+        "conflictingRowsRemoved": 0,
+        "duplicatesRemoved": 1,
+        "testOverlapRemoved": 0
+      },
+      "test": {
+        "original": 3080,
+        "selected": 320,
+        "emptyRemoved": 0,
+        "conflictingRowsRemoved": 0,
+        "duplicatesRemoved": 0
+      }
+    },
+    "conflictingMessageCount": 0,
+    "duplicatePolicy": "Casefold and collapse whitespace for audit only. Drop all conflicting labels; keep first within each source. Test wins cross-source overlaps; remove from train before split.",
+    "splitPolicy": "Per class: SHA256(42:normalized text) order; first round(20%) validation, rest training. Original test reserved. Original text unchanged for ML input.",
+    "counts": {
+      "train": {
+        "card_arrival": 122,
+        "card_not_working": 89,
+        "pending_card_payment": 127,
+        "declined_card_payment": 122,
+        "pending_transfer": 118,
+        "cancel_transfer": 126,
+        "cash_withdrawal_charge": 142,
+        "passcode_forgotten": 84
+      },
+      "validation": {
+        "card_arrival": 31,
+        "card_not_working": 22,
+        "pending_card_payment": 32,
+        "declined_card_payment": 31,
+        "pending_transfer": 30,
+        "cancel_transfer": 31,
+        "cash_withdrawal_charge": 35,
+        "passcode_forgotten": 21
+      },
+      "test": {
+        "card_arrival": 40,
+        "card_not_working": 40,
+        "pending_card_payment": 40,
+        "declined_card_payment": 40,
+        "pending_transfer": 40,
+        "cancel_transfer": 40,
+        "cash_withdrawal_charge": 40,
+        "passcode_forgotten": 40
+      }
+    },
+    "preparedSha256": {
+      "train": "4c9012baa11cd15b05ae56d8aa783a517c6e993e5032ca7cf3fabf237453ea0e",
+      "validation": "5379fb39c7b250122343e1efa6c4a8cfa0e8047ba0f44cf7fce6bb38df3c5a00",
+      "test": "23cf022f691fd0231370343164fdfd0817fc4ad8387ef6ddb7580d417ec6fd13"
+    }
+  }
+}
