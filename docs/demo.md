@@ -1,6 +1,6 @@
 # Five-minute demonstration
 
-Before starting: run `bash scripts/start.sh`, open `http://127.0.0.1:4200`, and prepare separate browser profiles/private windows for customer, Cards agent and admin. All passwords: `DemoHelpdesk!2026`. Use fictional details.
+Before starting: run `.\scripts\start.ps1`, open `http://127.0.0.1:4200`, and prepare separate browser profiles/private windows for customer, Cards agent and admin. All passwords: `DemoHelpdesk!2026`. Use fictional details.
 
 | Time | Action / narration |
 |---|---|
@@ -12,4 +12,12 @@ Before starting: run `bash scripts/start.sh`, open `http://127.0.0.1:4200`, and 
 | 3:55–4:35 | Open `artifacts/reports/test-ml.json` and `test-baseline.json`. Explain the 930/233/320 split, original held-out test source, 97.19% vs 68.44% accuracy, macro-F1 and confusion matrix. Explain that model score is not verified correctness probability and dashboard workload is unrelated to research metrics. |
 | 4:35–5:00 | Show `STATUS.md`, test results and architecture. Explain eight-class limitations, human review, and future offline retraining. No correction changes the current model automatically. |
 
-Optional missing-model demonstration: stop the API and start with `Paths__Model=/private/tmp/no-helpdesk-model.zip ASPNETCORE_ENVIRONMENT=Development bash scripts/dotnet.sh run --project src/SmartHelpdesk.Api --no-launch-profile --urls http://127.0.0.1:5080`. Create a new customer ticket: it still saves, displays pending manual review, and appears in the admin review queue. Restore the normal API afterward. This does not require deleting the trained model.
+Optional missing-model demonstration: stop the normal application, then run the API in one PowerShell terminal:
+
+```powershell
+$env:Paths__Model = Join-Path $env:TEMP 'no-helpdesk-model.zip'
+$env:ASPNETCORE_ENVIRONMENT = 'Development'
+.\scripts\dotnet.ps1 run --project src/SmartHelpdesk.Api --no-launch-profile --urls http://127.0.0.1:5080
+```
+
+In a second terminal, run `npm.cmd start` from `src/smart-helpdesk-ui`. Create a customer ticket: it still saves, displays pending manual review, and appears in the admin review queue. After stopping both processes, run `Remove-Item Env:Paths__Model -ErrorAction SilentlyContinue` in the API terminal and use `start.ps1` for normal operation. This does not delete the trained model.

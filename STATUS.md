@@ -1,3 +1,11 @@
+# Windows setup conversion — 3 December 2026
+
+Setup now targets Windows 11 x64 with native PowerShell scripts. Bash setup scripts were removed. See [Windows instructions](README.md) and [environment](docs/environment.md). A Windows CI workflow covers setup, build, training, migration checks, backend tests and browser tests. It has not been run from this session; Windows execution remains unverified.
+
+Local conversion checks passed: all seven scripts parsed with PowerShell 7.4.13; non-Windows rejection, native failure handling, argument forwarding with spaces and local SDK path selection were exercised. Workflow YAML parsed successfully. These are setup checks on the development host, not Windows runtime verification.
+
+The following is the historical implementation report. Its measurements and passed checks predate this conversion.
+
 # Delivery status — 22 November 2026
 
 Implemented and verified locally on **macOS 26.7.1, native Apple Silicon Arm64**. This was not remote Linux execution. [Environment details](docs/environment.md).
@@ -12,7 +20,7 @@ Implemented and verified locally on **macOS 26.7.1, native Apple Silicon Arm64**
 - ML.NET description-only text featurization + SDCA maximum entropy classifier, shared contracts, separate trainer and API saved-model loading. Serialized thread-safe inference with model hash/version checks.
 - Revision/hash-pinned BANKING77 preparation, quoted CSV parsing, empty/duplicate/conflict audits, deterministic stratified train/validation split and untouched original-source test split. No synthetic research data.
 - Frozen independent keyword baseline, measured validation/final evaluation, macro-F1 from per-class precision/recall, confusion matrices, per-example prediction CSVs, and documented warm-inference latency measurements.
-- Mac setup/install/train/start/verify scripts, locked dependencies, README, Mermaid architecture/database diagrams, methodology and five-minute demo.
+- Locked dependencies, README, Mermaid architecture/database diagrams, methodology and five-minute demo. The earlier setup scripts have been replaced by Windows PowerShell scripts.
 
 ## Verification
 

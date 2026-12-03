@@ -50,7 +50,7 @@ Artifacts in `artifacts/reports/`:
 - `*-predictions.csv`: example SHA256, true label, predicted label for every evaluated example. Hashes join against prepared input without committing dataset messages.
 - `dataset-manifest.json`: exact source/prepared hashes, revision, counts, policy and split settings.
 
-Run `bash scripts/train.sh` to regenerate. Model ZIPs, raw/prepared messages and local databases are intentionally ignored. Reports are retained for review, distinct from the UI's demo-workload counters.
+Run `.\scripts\train.ps1` to regenerate. Model ZIPs, raw/prepared messages and local databases are intentionally ignored. Reports are retained for review, distinct from the UI's demo-workload counters.
 
 ## Human feedback and limitations
 

@@ -1,0 +1,9 @@
+Windows setup conversion checks
+Host: macOS; temporary PowerShell 7.4.13 runtime
+Seven PowerShell scripts: parsed successfully
+Non-Windows guard: passed
+Native nonzero exit handling: passed
+Native argument forwarding with spaces: passed
+Local SDK selection with spaces: passed
+Windows CI workflow YAML: parsed successfully
+Windows execution / PowerShell 5.1 execution: NOT RUN
