@@ -60,6 +60,14 @@ public class HelpdeskFactory : WebApplicationFactory<Program>
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);
+        // Release SQLite's pooled file handles before deleting this fixture's database.
+        using var connection = new Microsoft.Data.Sqlite.SqliteConnection(
+            new Microsoft.Data.Sqlite.SqliteConnectionStringBuilder
+            {
+                DataSource = Path.Combine(directory, "test.db"),
+                ForeignKeys = true
+            }.ToString());
+        Microsoft.Data.Sqlite.SqliteConnection.ClearPool(connection);
         if (Directory.Exists(directory)) Directory.Delete(directory, true);
     }
 }

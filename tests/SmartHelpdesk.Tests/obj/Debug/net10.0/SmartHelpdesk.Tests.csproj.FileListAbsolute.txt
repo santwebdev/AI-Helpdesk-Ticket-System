@@ -472,3 +472,6 @@
 /Users/santoshmakne/Project/tests/SmartHelpdesk.Tests/obj/Debug/net10.0/SmartHelpdesk.Tests.pdb
 /Users/santoshmakne/Project/tests/SmartHelpdesk.Tests/obj/Debug/net10.0/SmartHelpdesk.Tests.genruntimeconfig.cache
 /Users/santoshmakne/Project/tests/SmartHelpdesk.Tests/obj/Debug/net10.0/ref/SmartHelpdesk.Tests.dll
+/Users/santoshmakne/AI-Helpdesk-Ticket-System/tests/SmartHelpdesk.Tests/obj/Debug/net10.0/SmartHelpdesk.Tests.dll
+/Users/santoshmakne/AI-Helpdesk-Ticket-System/tests/SmartHelpdesk.Tests/obj/Debug/net10.0/refint/SmartHelpdesk.Tests.dll
+/Users/santoshmakne/AI-Helpdesk-Ticket-System/tests/SmartHelpdesk.Tests/obj/Debug/net10.0/SmartHelpdesk.Tests.pdb
