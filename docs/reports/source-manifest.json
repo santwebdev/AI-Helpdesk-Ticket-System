@@ -1,0 +1,111 @@
+{
+  "reviewDate": "2026-12-15",
+  "sourceFolder": "../documentations/Ai-helpdesk",
+  "selectedMidEdition": "50_Percent_With_Screens",
+  "finalReportSource": "No final report was present in the supplied folder; new report prepared from current source and saved evidence.",
+  "importedReports": [
+    {
+      "source": "PDFs/Smart_Helpdesk_Abstract_and_Outline.pdf",
+      "sourceSha256": "70fd09e0b0ff8d8bea8c5f4f00462c991a2ecb9de5e14d3c6c108506ae8e05ab",
+      "repositoryFile": "Smart_Helpdesk_Abstract_and_Outline.pdf",
+      "repositorySha256": "70fd09e0b0ff8d8bea8c5f4f00462c991a2ecb9de5e14d3c6c108506ae8e05ab",
+      "action": "Copied unchanged"
+    },
+    {
+      "source": "PDFs/Smart_Helpdesk_Mid_Sem_Report_50_Percent_With_Screens.pdf",
+      "sourceSha256": "96fba68de8df9c6534fccdecc03ad42b1348b5051367670e551e9a6d088ee65b",
+      "repositoryFile": "Smart_Helpdesk_Mid_Sem_Report.pdf",
+      "repositorySha256": "81a3031ccb6ed86e1d6bfc6d79ec41b7645dadf8b21457e198f649cc2dd12435",
+      "action": "Original 25 pages preserved; dated repository note appended"
+    },
+    {
+      "source": "PDFs/Smart_Helpdesk_Mid_Sem_Report_50_Percent_With_Screens_Editable.docx",
+      "sourceSha256": "e6a1cb970edce7bfe72b712f8a738e557b777dffe7e0ac0e583ba858450eb311",
+      "repositoryFile": "Smart_Helpdesk_Mid_Sem_Report.docx",
+      "repositorySha256": "350c7d6e267e6f342c5f00b4ce29e3a93c23207cef06feae2815a9add6e6d497",
+      "action": "Original content and embedded figures retained; dated repository note appended"
+    }
+  ],
+  "screenshots": [
+    {
+      "source": "Screens/AdminConfiguration.jpeg",
+      "repositoryFile": "assets/AdminConfiguration.jpeg",
+      "sha256": "fa5e6779edafbbd360f4a2805277fd1e7f34825e9844918b9c620255e2b44a15",
+      "copiedWithoutVisualChanges": true
+    },
+    {
+      "source": "Screens/AgentTeamQueue.jpeg",
+      "repositoryFile": "assets/AgentTeamQueue.jpeg",
+      "sha256": "09bd5ec314ad6deaab7d7217d6c30e6b56ccb75de7e751c6d371b1f9d3c1082b",
+      "copiedWithoutVisualChanges": true
+    },
+    {
+      "source": "Screens/CustomerTicketCreation.jpeg",
+      "repositoryFile": "assets/CustomerTicketCreation.jpeg",
+      "sha256": "780b3a8261334e3cc8d088b43f5dad97e8a51639464cb14fd3893fe99090c48e",
+      "copiedWithoutVisualChanges": true
+    },
+    {
+      "source": "Screens/CustomerTicketList.jpeg",
+      "repositoryFile": "assets/CustomerTicketList.jpeg",
+      "sha256": "c40b931db11fb0a42c0793fe7a8a7ba6b11f00459bdf3a959c942affa5006dc5",
+      "copiedWithoutVisualChanges": true
+    },
+    {
+      "source": "Screens/DashboardOverview.jpeg",
+      "repositoryFile": "assets/DashboardOverview.jpeg",
+      "sha256": "d764b063032539c05e1d2f9b48d1246683b52d185fd1271d632bdfcb5cd8c2a6",
+      "copiedWithoutVisualChanges": true
+    },
+    {
+      "source": "Screens/LoginAndRoleBasedEntry.jpeg",
+      "repositoryFile": "assets/LoginAndRoleBasedEntry.jpeg",
+      "sha256": "1f30d2b23ecf15c9127c08ee113028045f57252ee48af76132d8497bbf59207b",
+      "copiedWithoutVisualChanges": true
+    },
+    {
+      "source": "Screens/TicketAuditHistory.jpeg",
+      "repositoryFile": "assets/TicketAuditHistory.jpeg",
+      "sha256": "44f6a5f2f0a93c731565c7d4964c6f9d60c921e28c19a4df472f218f2b674eb7",
+      "copiedWithoutVisualChanges": true
+    },
+    {
+      "source": "Screens/TicketDetailAndReview.jpeg",
+      "repositoryFile": "assets/TicketDetailAndReview.jpeg",
+      "sha256": "313e6a85768347739990211e057f378a341f47804bf41d292808e3d79b827166",
+      "copiedWithoutVisualChanges": true
+    }
+  ],
+  "embeddedFigureSource": {
+    "docx": "PDFs/Smart_Helpdesk_Mid_Sem_Report_50_Percent_With_Screens_Editable.docx",
+    "members": {
+      "word/media/image1.jpeg": "assets/bits_logo.jpeg",
+      "word/media/image2.png": "assets/architecture.png",
+      "word/media/image3.png": "assets/workflow.png",
+      "word/media/image4.png": "assets/database.png"
+    }
+  },
+  "captionCorrections": {
+    "TicketDetailAndReview.jpeg": "Agent overview/dashboard",
+    "TicketAuditHistory.jpeg": "Administrator all-ticket list"
+  },
+  "verificationBoundary": "Historical Mac runtime evidence; Windows runtime acceptance unverified. No new application/training/backend/browser run during report preparation.",
+  "generatedFinalReport": {
+    "reportDate": "2026-12-15",
+    "pdfPages": 33,
+    "files": [
+      {
+        "file": "Smart_Helpdesk_Final_Report.md",
+        "sha256": "ff165b906d6875631adbe63d99e6b6cdc65a2bb23ebea70a4f13b525ea690a8d"
+      },
+      {
+        "file": "Smart_Helpdesk_Final_Report.docx",
+        "sha256": "f6d7351223bf50157ca46b9e0218e49bb060ea24502a4396eb14faf1145322ec"
+      },
+      {
+        "file": "Smart_Helpdesk_Final_Report.pdf",
+        "sha256": "94a511f798db4c2761306c71eb7ad1dfefe0f366e543a2f182744aaf59bfeb94"
+      }
+    ]
+  }
+}

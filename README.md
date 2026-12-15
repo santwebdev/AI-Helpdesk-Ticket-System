@@ -4,6 +4,16 @@ A working M.Tech project for a simulated bank. ASP.NET Core 10 controllers, Angu
 
 The model supports **eight BANKING77 categories only**. Agent corrections are stored as feedback; they do not update the running model. See [methodology](docs/methodology.md), [architecture](docs/architecture.md), [demo walkthrough](docs/demo.md), and [verification status](STATUS.md).
 
+## Project reports and viva preparation
+
+The [academic report index](docs/reports/README.md) contains the supplied abstract/outline, the mid-semester report with a dated repository review note, and a final report prepared from the implementation and retained evidence. The original mid-semester milestone is preserved; recorded Mac results and pending Windows validation are identified separately.
+
+| Document | PDF | Editable version |
+|---|---|---|
+| Mid-semester report | [Read PDF](docs/reports/Smart_Helpdesk_Mid_Sem_Report.pdf) | [Word](docs/reports/Smart_Helpdesk_Mid_Sem_Report.docx) |
+| Final report | [Read PDF](docs/reports/Smart_Helpdesk_Final_Report.pdf) | [Word](docs/reports/Smart_Helpdesk_Final_Report.docx) · [Markdown](docs/reports/Smart_Helpdesk_Final_Report.md) |
+| 120 viva questions and answers | — | [Word](docs/Viva_Questions_and_Answers.docx) · [Markdown](docs/Viva_Questions_and_Answers.md) |
+
 ## Windows setup
 
 Target: **Windows 11 x64**, using **64-bit Windows PowerShell 5.1 or PowerShell 7**. Run commands in PowerShell, from the project folder. Administrator access is not required by the project scripts. Bash, Homebrew, WSL, Docker, a global Angular CLI, and a separate database server are not required.
